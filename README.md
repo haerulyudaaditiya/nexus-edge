@@ -1,30 +1,28 @@
-# Nexus Edge | The Future of Connection
-
-![Nexus Edge](public/nexus-logo.svg)
+# Nexus Edge | Masa Depan Konektivitas
 
 > **"Beyond Intelligence. Beyond Design."**
 
-Nexus Edge is a state-of-the-art landing page experience designed to showcase high-end neural interface technology. It replaces the traditional "flat" web with a cinematic, 3D-immersive journey.
+Nexus Edge adalah pengalaman landing page mutakhir yang dirancang untuk memamerkan teknologi antarmuka saraf kelas atas. Proyek ini menggantikan web "datar" tradisional dengan perjalanan sinematik yang imersif dalam 3D.
 
-## Key Features
+## Fitur Utama
 
-### 1. Cinematic 3D Immersion
--   **Engine**: Built with **React Three Fiber (R3F)** and **Three.js**.
--   **Experience**: A continuous starfield (`<Background3D />`) that flows seamlessly behind transparent content sections.
--   **Levitation**: Product shots feature a custom physics-based floating animation with breathing shadows.
+### 1. Imersi 3D Sinematik
+-   **Engine**: Dibangun dengan **React Three Fiber (R3F)** dan **Three.js**.
+-   **Experience**: Medan bintang tanpa batas (`<Background3D />`) yang mengalir mulus di belakang bagian konten transparan.
+-   **Levitation**: Tampilan produk menampilkan animasi mengambang berbasis fisika kustom dengan bayangan yang bernapas.
 
-### 2. Psychological Sales Flow (AIDA)
-The user journey is engineered for conversion:
--   **Attention**: "Mindblowing" Hero section with gradient typography.
--   **Interest**: Neon-glass `ValueVisualizer` cards.
--   **Desire**: Parallax `ProductCard` showcase.
--   **Trust**: Infinite Marquee (partner logos) & Glassmorphic `FAQSection`.
--   **Action**: A massive "Singularity" Call-To-Action (CTA).
+### 2. Alur Penjualan Psikologis (AIDA)
+Perjalanan pengguna direkayasa untuk konversi:
+-   **Attention**: Bagian Hero yang "Mindblowing" dengan tipografi gradien.
+-   **Interest**: Kartu `ValueVisualizer` kaca neon.
+-   **Desire**: Pameran `ProductCard` dengan efek parallax dan levitasi.
+-   **Trust**: Marquee Tanpa Batas (logo partner) & `FAQSection` Glassmorphic.
+-   **Action**: Call-To-Action (CTA) "Singularity" yang masif.
 
-### 3. "Unicorn" Grade Polish
--   **Mobile-First**: Fluid layouts (`min-h-screen`) that adapt perfectly to iOS/Android.
--   **Performance**: Zero-layout shift, optimized asset loading, and a custom "Boot Sequence" preloader.
--   **Identity**: Custom Geometric 'N' Monogram and Open Graph social preview cards.
+### 3. Kualitas Kelas "Unicorn"
+-   **Mobile-First**: Tata letak fleksibel (`min-h-screen`) yang beradaptasi sempurna dengan iOS/Android.
+-   **Performa**: Tanpa pergeseran tata letak (zero-layout shift), pemuatan aset yang dioptimalkan, dan preloader "Boot Sequence" kustom.
+-   **Identitas**: Monogram Geometris 'N' Kustom dan kartu pratinjau sosial Open Graph.
 
 ## Tech Stack
 
@@ -34,15 +32,15 @@ The user journey is engineered for conversion:
 -   **3D**: [@react-three/fiber](https://docs.pmnd.rs/react-three-fiber) + [Maath](https://github.com/pmndrs/maath)
 -   **Icons**: [Lucide React](https://lucide.dev/)
 
-## Getting Started
+## Panduan Memulai
 
-### Prerequisites
+### Prasyarat
 -   Node.js 18+
--   npm or yarn
+-   npm atau yarn
 
-### Installation
+### Instalasi
 
-1.  **Clone the repository**
+1.  **Clone repository**
     ```bash
     git clone https://github.com/haerulyudaaditiya/nexus-edge.git
     cd nexus-edge
@@ -54,24 +52,24 @@ The user journey is engineered for conversion:
     ```
 
 3.  **Setup Environment**
-    Create a `.env` file in the root directory:
+    Buat file `.env` di direktori root:
     ```env
     VITE_CONTENTFUL_SPACE_ID=your_space_id
     VITE_CONTENTFUL_ACCESS_TOKEN=your_access_token
     ```
 
-4.  **Run Development Server**
+4.  **Jalankan Server Development**
     ```bash
     npm run dev
     ```
 
-5.  **Build for Production**
+5.  **Build untuk Production**
     ```bash
     npm run build
     ```
 
-## Security Note
-This repository relies on environment variables for API content. **Never commit your `.env` file.** The `.gitignore` is pre-configured to exclude it.
+## Catatan Keamanan
+Repository ini mengandalkan environment variables untuk konten API. **Jangan pernah commit file `.env` Anda.** File `.gitignore` sudah dikonfigurasi untuk mengecualikannya.
 
-## License
+## Lisensi
 MIT License.
